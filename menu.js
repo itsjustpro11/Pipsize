@@ -2,7 +2,7 @@
 (function () {
   'use strict';
   var PS = window.PS, S = window.FXStats;
-  var VERSION = '2.0.0';
+  var VERSION = '2.1.0';
 
   function ico(color, path) { return '<span class="ico" style="background:' + color + '">' + PS.icon(path) + '</span>'; }
   function navRow(id, color, path, label, value) {

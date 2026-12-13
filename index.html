@@ -76,8 +76,11 @@
     </div>
 
     <div class="card calc-hero" aria-live="polite">
-      <div class="top"><span class="eyebrow">Position size</span><span class="pill" id="heroInst">EUR/USD</span></div>
-      <button class="lot" id="lotBtn" type="button" aria-label="Lot size. Tap to copy."><span id="lotOut">0.20</span><span class="lot-unit">lots</span></button>
+      <div class="top"><span class="eyebrow">Position size · <span id="heroInst">EUR/USD</span></span>
+        <div class="seg size-toggle" role="radiogroup" aria-label="Show size as" data-bind="sizeUnit" style="--n:2;--i:0">
+          <span class="thumb"></span><button type="button" role="radio" data-v="lots">Lots</button><button type="button" role="radio" data-v="units">Units</button>
+        </div></div>
+      <button class="lot" id="lotBtn" type="button" aria-label="Position size. Tap to copy."><span id="lotOut">0.20</span><span class="lot-unit" id="lotUnit">lots</span></button>
       <span class="copied" id="copied">Copied</span>
       <div class="calc-sub" id="heroSub">20,000 units · $2.00 per pip</div>
       <div class="calc-trio">
@@ -165,6 +168,7 @@
 
   <section class="page" data-page="journal" aria-label="Journal"></section>
   <section class="page" data-page="learn" aria-label="Learn"></section>
+  <section class="page" data-page="bot" aria-label="Bot"></section>
 </main>
 
 <!-- Tab bar -->
@@ -184,10 +188,14 @@
   <button class="tab" data-tab="learn" aria-label="Learn">
     <svg viewBox="0 0 28 28"><path class="fillable" d="M14 5.5l11 5-11 5-11-5z"/><path d="M7.5 12.8V18c0 1.6 2.9 3.5 6.5 3.5s6.5-1.9 6.5-3.5v-5.2M25 10.5v6"/></svg><span>Learn</span>
   </button>
+  <button class="tab" data-tab="bot" aria-label="Bot">
+    <svg viewBox="0 0 28 28"><rect class="fillable" x="5" y="9" width="18" height="14" rx="4.5"/><path d="M14 4.5V9M11 15h.01M17 15h.01M11.5 19h5M3 14.5v3M25 14.5v3"/><circle cx="14" cy="4" r="1.2" fill="currentColor"/></svg><span>Bot</span>
+  </button>
 </nav>
 
 <script src="calc.js"></script>
 <script src="stats.js"></script>
+<script src="bot.js"></script>
 <script src="core.js"></script>
 <script src="charts.js"></script>
 <script src="trade.js"></script>
@@ -196,6 +204,7 @@
 <script src="journal.js"></script>
 <script src="calculator.js"></script>
 <script src="learn.js"></script>
+<script src="botpage.js"></script>
 <script src="menu.js"></script>
 <script src="boot.js"></script>
 </body>

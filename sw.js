@@ -1,8 +1,8 @@
 /* Offline cache. Bump VERSION whenever any app file changes. */
-var VERSION = 'pipsize-v2.0.0';
+var VERSION = 'pipsize-v2.1.0';
 var ASSETS = [
   './', 'index.html', 'styles.css', 'calc.js', 'stats.js', 'core.js', 'charts.js', 'trade.js', 'overview.js', 'calendar.js',
-  'journal.js', 'calculator.js', 'learn.js', 'menu.js', 'boot.js', 'manifest.webmanifest',
+  'journal.js', 'calculator.js', 'learn.js', 'bot.js', 'botpage.js', 'PipSizeBot.mq5', 'menu.js', 'boot.js', 'manifest.webmanifest',
   'icon.svg', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png', 'maskable-512.png'
 ];
 

@@ -17,7 +17,7 @@
   }
   PS.defaultBroker = defaultBroker;
   function defaultCalc() {
-    return { v: 1, broker: 'FundedNext', riskPct: '1', instrument: 'EURUSD', slPips: '30', rr: 3,
+    return { v: 1, broker: 'FundedNext', riskPct: '1', instrument: 'EURUSD', slPips: '30', rr: 3, sizeUnit: 'lots',
       brokers: { FundedNext: defaultBroker(), FXTM: defaultBroker() } };
   }
   function defaultAccount(start) { return { startBalance: start || '6000', target: '', daily: '', maxLoss: '' }; }
