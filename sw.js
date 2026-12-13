@@ -1,7 +1,8 @@
 /* Offline cache. Bump VERSION whenever any app file changes. */
-var VERSION = 'pipsize-v1.0.1';
+var VERSION = 'pipsize-v2.0.0';
 var ASSETS = [
-  './', 'index.html', 'styles.css', 'calc.js', 'app.js', 'manifest.webmanifest',
+  './', 'index.html', 'styles.css', 'calc.js', 'stats.js', 'core.js', 'charts.js', 'trade.js', 'overview.js', 'calendar.js',
+  'journal.js', 'calculator.js', 'learn.js', 'menu.js', 'boot.js', 'manifest.webmanifest',
   'icon.svg', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png', 'maskable-512.png'
 ];
 

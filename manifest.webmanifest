@@ -1,13 +1,13 @@
 {
-  "name": "PipSize — FX Position Sizer",
+  "name": "PipSize — Trading Journal",
   "short_name": "PipSize",
-  "description": "Position-size calculator for EUR/USD and GBP/USD. Works offline.",
+  "description": "Trading journal, P&L calendar and position-size calculator. Works offline.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#08090b",
-  "theme_color": "#08090b",
+  "background_color": "#000000",
+  "theme_color": "#000000",
   "icons": [
     { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
     { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
